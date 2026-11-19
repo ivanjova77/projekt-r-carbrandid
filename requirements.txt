@@ -1,0 +1,12 @@
+torch
+torchvision
+timm
+ultralytics
+pytorch-grad-cam
+scikit-learn
+pandas
+matplotlib
+seaborn
+gradio
+tqdm
+wandb

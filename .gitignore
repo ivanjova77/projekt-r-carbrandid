@@ -1,0 +1,24 @@
+# Podaci, modeli i rezultati ne idu na GitHub (preveliki)
+data/raw/*
+data/processed/*
+data/zagreb/*
+checkpoints/*
+results/*
+!**/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Alati
+wandb/
+runs/
+.env
+.vscode/
+.idea/
+
+# Office privremene datoteke
+~$*
