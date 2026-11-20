@@ -27,7 +27,7 @@ docs/          plan projekta i tehnička dokumentacija
 
 ## Podjela posla
 
-| | Ivan Jović | Kolega |
+| | Ivan Jović | Antonio Nović |
 |---|---|---|
 | Podaci | skupovi, mapiranje, DataLoader | zagrebački testni skup |
 | Modeli | CNN (ResNet/EfficientNet) | ViT/DeiT, hiperparametri |
