@@ -1,7 +1,8 @@
 # Podaci, modeli i rezultati ne idu na GitHub (preveliki)
 data/raw/*
 data/processed/*
-data/zagreb/*
+data/commons/*
+!data/commons/izvori.csv
 checkpoints/*
 results/*
 !**/.gitkeep

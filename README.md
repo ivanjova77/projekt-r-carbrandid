@@ -29,7 +29,7 @@ docs/          plan projekta i tehnička dokumentacija
 
 | | Ivan Jović | Antonio Nović |
 |---|---|---|
-| Podaci | skupovi, mapiranje, DataLoader | zagrebački testni skup |
+| Podaci | skupovi, mapiranje, DataLoader | testni skup europskih marki (Wikimedia Commons) |
 | Modeli | CNN (ResNet/EfficientNet) | ViT/DeiT, hiperparametri |
 | Sustav | YOLO, end-to-end pipeline | evaluacija, Grad-CAM |
 | Završno | integracija | demo aplikacija |
